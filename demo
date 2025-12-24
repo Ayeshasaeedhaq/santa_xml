@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Response>
+  <Say voice="alice">
+    Ho ho ho! This is Santa Claus calling.
+    I just wanted to say you’re on the nice list.
+    Merry Christmas!
+  </Say>
+</Response>
